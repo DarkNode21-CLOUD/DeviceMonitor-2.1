@@ -1,0 +1,75 @@
+73 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.11
+74 INFO: Python: 3.13.14
+84 INFO: Platform: Windows-11-10.0.26300-SP0
+84 INFO: Python environment: C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0
+85 INFO: wrote C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\DeviceMonitor.spec
+86 INFO: Removing temporary files and cleaning cache in C:\Users\jossa\AppData\Local\pyinstaller
+87 INFO: Module search paths (PYTHONPATH):
+['C:\\Users\\jossa\\OneDrive\\Desktop\\Nueva carpeta',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\python313.zip',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\DLLs',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0',
+ 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages',
+ 'C:\\Program '
+ 'Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\\Lib\\site-packages',
+ 'C:\\Users\\jossa\\OneDrive\\Desktop\\Nueva carpeta']
+278 INFO: checking Analysis
+278 INFO: Building Analysis because Analysis-00.toc is non existent
+278 INFO: Looking for Python shared library...
+278 INFO: Using Python shared library: C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.3824.0_x64__qbz5n2kfra8p0\python313.dll
+278 INFO: Running Analysis Analysis-00.toc
+278 INFO: Target bytecode optimization level: 0
+278 INFO: Initializing module dependency graph...
+279 INFO: Initializing module graph hook caches...
+287 INFO: Analyzing modules for base_library.zip ...
+930 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+936 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+988 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+1937 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+2573 INFO: Caching module dependency graph...
+2590 INFO: Analyzing C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\device_monitor.py
+2652 INFO: Processing standard module hook 'hook-sysconfig.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+2654 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+2671 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+2812 INFO: Processing pre-find-module-path hook 'hook-tkinter.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks\\pre_find_module_path'
+2813 INFO: TclTkInfo: initializing cached Tcl/Tk info...
+2971 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+3003 INFO: Processing standard module hook 'hook-psutil.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\_pyinstaller_hooks_contrib\\stdhooks'
+3035 INFO: Processing module hooks (post-graph stage)...
+3036 INFO: Processing standard module hook 'hook-_tkinter.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks'
+3040 INFO: Performing binary vs. data reclassification (927 entries)
+3087 INFO: Looking for ctypes DLLs
+3102 INFO: Analyzing run-time hooks ...
+3103 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks'
+3104 INFO: Including run-time hook 'pyi_rth__tkinter.py' from 'C:\\Users\\jossa\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\PyInstaller\\hooks\\rthooks'
+3115 INFO: Creating base_library.zip...
+3160 INFO: Looking for dynamic libraries
+3254 INFO: Extra DLL search directories (AddDllDirectory): []
+3254 INFO: Extra DLL search directories (PATH): []
+3358 INFO: Warnings written to C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\build\DeviceMonitor\warn-DeviceMonitor.txt
+3366 INFO: Graph cross-reference written to C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\build\DeviceMonitor\xref-DeviceMonitor.html
+3388 INFO: checking PYZ
+3388 INFO: Building PYZ because PYZ-00.toc is non existent
+3388 INFO: Building PYZ (ZlibArchive) C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\build\DeviceMonitor\PYZ-00.pyz
+3507 INFO: Building PYZ (ZlibArchive) C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\build\DeviceMonitor\PYZ-00.pyz completed successfully.
+3517 INFO: checking PKG
+3517 INFO: Building PKG because PKG-00.toc is non existent
+3517 INFO: Building PKG (CArchive) DeviceMonitor.pkg
+5242 INFO: Building PKG (CArchive) DeviceMonitor.pkg completed successfully.
+5252 INFO: Bootloader C:\Users\jossa\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\LocalCache\local-packages\Python313\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+5252 INFO: checking EXE
+5252 INFO: Building EXE because EXE-00.toc is non existent
+5252 INFO: Building EXE from EXE-00.toc
+5252 INFO: Copying bootloader EXE to C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\dist\DeviceMonitor.exe
+5276 INFO: Copying icon to EXE
+5297 INFO: Copying 0 resources to EXE
+5297 INFO: Embedding manifest in EXE
+5315 INFO: Appending PKG archive to EXE
+5392 INFO: Fixing EXE headers
+5564 INFO: Building EXE from EXE-00.toc completed successfully.
+5573 INFO: Build complete! The results are available in: C:\Users\jossa\OneDrive\Desktop\Nueva carpeta\dist
